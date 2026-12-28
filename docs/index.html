@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Продажи сети · Retail Analytics</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:32px 4%;max-width:1260px;background:#f4f5ef;color:#143933;font:15px/1.5 system-ui}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}a{color:#096858}header{font-weight:700;letter-spacing:1px;border-bottom:1px solid #cbd6cc;padding-bottom:16px}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.05em;margin:24px 0}select,button{padding:10px;border:1px solid #b9ccc2;border-radius:8px;background:white;color:inherit;font:inherit}button{cursor:pointer}section{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:16px}article{background:white;border-radius:16px;padding:22px;min-width:0}article:first-child{background:#10483f;color:white}strong{display:block;font-size:clamp(23px,3vw,36px);letter-spacing:-.04em;margin:5px 0}h2{font-size:20px;margin:0 0 10px}.down{color:#b43e1d}.up{color:#087553}article:first-child span{color:#fff}svg{width:100%;display:block;min-width:620px}rect:hover{opacity:.68}main{overflow:auto}table{width:100%;text-align:right;border-collapse:collapse;white-space:nowrap}td,th{padding:12px 9px;border-bottom:1px solid #e4eae6}td:first-child,th:first-child{text-align:left}footer{margin:22px 0}aside{padding:16px;background:#fce5cc;border-radius:10px;margin:15px 0}small{font-size:13px} @media(max-width:720px){section{grid-template-columns:1fr}article{padding:15px}h1{margin-bottom:0}nav{margin-bottom:15px}}
+</style>
+<header>◩ &nbsp; RETAIL ANALYTICS <small>Данил Басов · Синтетические данные</small></header>
+<nav><h1>Продажи сети</h1><div><select id="store" aria-label="Магазин"><option value="">Все магазины</option></select> <select id="cat" aria-label="Категория"><option value="">Все категории</option></select> <button id="reset">Сбросить</button></div></nav>
+<section id="cards"></section>
+<article><nav><h2>Динамика по месяцам</h2><select id="metric" aria-label="Показатель"><option value="5">Выручка</option><option value="6">Валовая прибыль</option></select></nav>
+<b style="color:#087763">■ 2025</b>　<b style="color:#627c78">■ 2024</b>　млн ₽
+<main><svg viewBox="0 0 960 255" role="img" aria-label="Сравнение по месяцам за два года"></svg></main></article>
+<aside id="note"></aside>
+<article><h2>Результаты за 2025 год</h2><main><table><thead><tr><th id="group"></th><th>Выручка, ₽</th><th>Год к году</th><th>Валовая прибыль, ₽</th><th>Год к году</th><th>Маржа</th></tr></thead><tbody></tbody></table></main></article>
+<footer><small>Маржа = валовая прибыль / выручка · Изменения относительно 2024 года</small><div><a href="monthly.csv">Продажи CSV</a> · <a href="segments.csv">ABC/XYZ сети CSV</a> · <a href="https://github.com/basovdanil/retail-analytics">GitHub</a></div></footer>
+<script src="data.js"></script><script src="app.js"></script></html>
